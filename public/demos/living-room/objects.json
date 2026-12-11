@@ -1,0 +1,158 @@
+[
+ {
+  "label": "Sofa",
+  "box": [
+   0,
+   0,
+   0.209,
+   0.156
+  ],
+  "friction": 220,
+  "bounce": 40,
+  "role": 155
+ },
+ {
+  "label": "Wall",
+  "box": [
+   0.207,
+   0,
+   1,
+   0.018
+  ],
+  "friction": 90,
+  "bounce": 120,
+  "role": 155
+ },
+ {
+  "label": "Dried stems",
+  "box": [
+   0.346,
+   0.008,
+   0.504,
+   0.239
+  ],
+  "friction": 120,
+  "bounce": 190,
+  "role": 155
+ },
+ {
+  "label": "Skirting board",
+  "box": [
+   0.193,
+   0.018,
+   1,
+   0.081
+  ],
+  "friction": 60,
+  "bounce": 130,
+  "role": 155
+ },
+ {
+  "label": "Hardwood floor",
+  "box": [
+   0,
+   0.081,
+   1,
+   1
+  ],
+  "friction": 78,
+  "bounce": 100,
+  "role": 20
+ },
+ {
+  "label": "Floor cushion",
+  "box": [
+   0,
+   0.153,
+   0.177,
+   0.393
+  ],
+  "friction": 230,
+  "bounce": 30,
+  "role": 155
+ },
+ {
+  "label": "Glass vase",
+  "box": [
+   0.391,
+   0.174,
+   0.46,
+   0.35
+  ],
+  "friction": 22,
+  "bounce": 200,
+  "role": 155
+ },
+ {
+  "label": "Woven rug",
+  "box": [
+   0.383,
+   0.228,
+   1,
+   0.744
+  ],
+  "friction": 228,
+  "bounce": 30,
+  "role": 210
+ },
+ {
+  "label": "Silicone yoga block",
+  "box": [
+   0.672,
+   0.247,
+   0.8,
+   0.397
+  ],
+  "friction": 120,
+  "bounce": 250,
+  "role": 155
+ },
+ {
+  "label": "Laptop stand",
+  "box": [
+   0.026,
+   0.418,
+   0.403,
+   0.776
+  ],
+  "friction": 58,
+  "bounce": 150,
+  "role": 85
+ },
+ {
+  "label": "Coffee-table book",
+  "box": [
+   0.831,
+   0.736,
+   1,
+   1
+  ],
+  "friction": 110,
+  "bounce": 118,
+  "role": 155
+ },
+ {
+  "label": "Ceramic mug",
+  "box": [
+   0.906,
+   0.765,
+   0.981,
+   0.881
+  ],
+  "friction": 40,
+  "bounce": 190,
+  "role": 155
+ },
+ {
+  "label": "Coffee",
+  "box": [
+   0.927,
+   0.778,
+   0.975,
+   0.833
+  ],
+  "friction": 40,
+  "bounce": 190,
+  "role": 155
+ }
+]
